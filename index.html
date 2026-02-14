@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta http-equiv="refresh" content="60">
+    <meta name="description" content="Temukan password tersembunyi-03, belajar menjadi CRACKING PASSWORD BASIC (dibutuhkan laptop)">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrackGL-03</title>
+    <link rel="icon" href="/assets/findme.png" type="image/x-icon" sizes="16x16">
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1><span>C</span>rackGL - Lv <span>03</span></h1>
+        <input class="data" id="dataset" type="number" placeholder="0   0   0   0" maxlength="4" minlength="4" required>
+        <p class="base">*<i>1. dev12 > console <br>
+               2. cari data dari kata 'konferensional' / 'portugialisme' / 'eksponensial' itu menggunakan method includes() di console <br>
+               [ variabel data corrupt => CORE_DATA ] <br>
+               3. gunakan method search() dari data bersifat <strong>'true'</strong> di antara 3 kata di nomor 2 untuk mengukur berapa hasil jarak tersebut <br>
+               4. hasil jarak tersebut(angka numerik) masukkan dalam input jawaban</i></p>
+        <div class="button">
+            <button class="except" id="button" onclick="submit()" type="button">SUBMIT</button>
+        </div>
+
+        <footer>
+            <p class="footer">Find the Password ~ <strong>PutLinx</strong></p>
+        </footer>
+    </div>
+    <script>
+        const CORE_DATA = "Data Corrupt : Lorem ipsum dolor, sit amet consectetur adipisicing elit. Lorem ipsuLorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos, dolorem id eum saepe necessitatibus molestias hic consequatur ratione laboriosam sunt quibusdam maiores quasi reprehenderit, laborum accusamus ad, odio tenetur. Sequi placeat officiis iste perferendis nisi dolorem explicabo hic harum nam blanditiis ratione rem quia tenetur dignissimos exercitationem repudiandae ex, quae obcaecati temporibus velit consequuntur? Corrupti blanditiis voluptates iusto omnis consectetur harum cum vitae molestiae minima, culpa explicabo modi laboriosam suscipit optio. Iure pariatur, officia expedita quo deleniti dignissimos, esse ex distinctio corrupti sapiente, voluptates quisquam ab saepe impedit tenetur. Necessitatibus commodi ducimus nostrum doloribus architecto earum provident recusandae. Ipsam, laudantium?m dolor, sit amet consectetur adipisicing elit. Quo nihil incidunt possimus, blanditiis nam sequi deleniti delectus aliquid consequuntur magni tempora saepe, dicta vitae reiciendis id recusandae pariatur minima similique aperiam. Eveniet ipsam totam vitae placeat ipsum ab soluta error quam, tempora maxime? Et officiis nulla dolor facilis perspiciatis aperiam accusamus bus modi consequuntur laudantium, omnis ipsam laborumLorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos, dolorem id eum saepe necessitatibus molestias hic consequatur ratione laboriosam sunt quibusdam maiores quasi reprehenderit, laborum accusamus ad, odio tenetur. Sequi placeat officiis iste perferendis nisi dolorem explicabo hic harum nam blanditiis ratione rem quia tenetur dignissimos exercitationem repudiandae ex, quae obcaecati temporibus velit consequuntur? Corrupti blanditiis voluptates iusto omnis consectetur harum cum vitae molestiae minima, culpa explicabo modi laboriosam suscipit optio. Iure pariatur, officia expedita quo deleniti dignissimos, esse ex distinctio corrupti sapiente, voluptates quisquam ab saepe impedit tenetur. Necessitatibus commodi ducimus nostrum doloribus architecto earum provident recusandae. Ipsam, laudantium? nobis exercitationem commodi eligendi rem tempora sequi doloribus mollitia tenetur ipsum dolorem. Unde quo molestiae iste atque voluptatum nulla repellendus numquam illum cum minus fugLorem ipsum dolor sit amet consectetur adipisicing elit. Dignissimos, dolorem id eum saepe necessitatibus molestias hic consequatur ratione laboriosam sunt quibusdam maiores quasi reprehenderit, laborum accusamus ad, odio tenetur. Sequi placeat officiis iste perferendis nisi dolorem explicabo hic harum nam blanditiis ratione rem quia tenetur dignissimos exercitationem repudiandae ex, quae obcaecati temporibus velit consequuntur? Corrupti blanditiis voluptates iusto omnis consectetur harum cum vitae molestiae minima, culpa explicabo modi laboriosam suscipit optio. Iure pariatur, officia expedita quo deleniti dignissimos, esse ex distinctio corrupti sapiente, voluptates quisquam ab saepe impedit tenetur. Necessitatibus commodi ducimus nostrum doloribus architecto earum provident recusandae. Ipsam, laudantium?iat nihil, consequuntur provident dicta labore recusandae inventore illo error quod magni placeat velit facere reiciendis aliquid? eksponensial Molestias!Quo nihil incidunt possimus, blanditiis nam sequi deleniti delectus aliquid consequuntur magni tempora saepe, dicta vitae reiciendis id recusandae pariatur minima similique aperiam. Eveniet ipsam totam vitae placeat ipsum ab soluta error quam, tempora maxime? Et officiis nulla dolor facilis perspiciatis aperiam accusamus voluptatibus modi consequuntur laudantium, omnis ipsam laborum nobis exercitationem commodi eligendi rem tempora sequi doloribus mollitia tenetur ipsum dolorem. Unde quo molestiae iste atque voluptatum nulla repellendus numquam illum cum minus fugiat nihil, consequuntur provident dicta labore recusandae inventore illo error quod magni placeat velit facere reiciendis aliquid? Molestias!";
+        const CORE_ERR = 'PASSWORD SALAH!';
+        const CORE_BLANK = 'ISI INPUTNYA!';
+        const CORE_VALID = 'PASSWORD DITEMUKAN!\nSelamat lv 2 telah diselesaikan.'
+        const input = document.querySelector('#dataset');
+        const CORE_KEY = '3277';
+
+        function submit() {
+            if(input.value === CORE_KEY) {
+                window.alert(CORE_VALID);
+                return 0;
+            } if(input.value === '') {
+                window.alert(CORE_BLANK);
+            } else {
+                window.alert(CORE_ERR);
+            }
+        }
+
+        console.info(CORE_DATA);
+    </script>
+</body>
+</html>

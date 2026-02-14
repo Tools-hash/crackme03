@@ -1,0 +1,89 @@
+*,
+body {
+    padding: 0;
+    margin: 0;
+    box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+    background: #30364F;
+    outline: none;
+    color: #F0F0DB;
+    box-sizing: border-box;
+}
+
+.container {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: 500px;
+    height: 650px;
+    background: #ACBAC4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.button {
+    position: fixed;
+    bottom: 15%;
+    background: #30364F;
+    text-align: center;
+}
+
+.button, .except {
+    padding: 10px 50px;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+    transition: all .3s ease-out;
+}
+
+.button, .except:hover {
+    cursor: pointer;
+    padding: 8px 45px;
+    font-size: 19px;
+}
+
+.container, .data {
+    position: fixed;
+    bottom: 60%;
+    padding: 10px 30px;
+    outline: none;
+    border: transparent;
+    color: white;
+    text-align: center;
+    border-radius: 3px;
+}
+
+* > span {
+    color: red;
+    font-size: 40px;
+    background: none;
+    font-size: Arial, cursive;
+}
+
+h1 {
+    position: absolute;
+    padding: 10px;
+    border-radius: 3px;
+    top: 15px;
+    color: black;
+    background: none;
+    /* Password : a76hj911pv */
+    font-size: 25px;
+}
+
+.base {
+    position: relative;
+    top: 25px;
+    padding: 5px 10px;
+    border-radius: 2px;
+}
+
+footer {
+    position: fixed;
+    bottom: 5px;
+}
+
+.footer {
+    padding: 4px;
+}
